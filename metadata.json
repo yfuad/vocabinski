@@ -1,0 +1,4 @@
+{
+  "name": "Vocabinski Extension",
+  "description": "A jQuery-based simulation of a browser extension. Highlights words on a page to analyze them with OpenAI (GPT-4o-mini) and save to a local Anki file."
+}
